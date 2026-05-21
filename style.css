@@ -56,6 +56,7 @@ nav ul li{
     padding-top: 5px;
     border: 2px solid black;
     border-radius: 20px;
+    list-style: none;
 }
 
 nav ul li a{
@@ -69,11 +70,12 @@ nav ul li:hover{
 }   
 
 h2{
+    font-weight: lighter;
 
 }
 
 h3{
-
+    
 }
 
 img{
@@ -89,9 +91,16 @@ footer{
 }
 
 @media (max-width: 600px) {
- 
-    .navigacio ul {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
+
+    main{
+        grid-template-areas:
+            "n"
+            "ar"
+            "as"
+             ;
+    }
+
+    .kartyak{
+        grid-template-columns: 1fr;
     }
 }
