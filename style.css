@@ -17,19 +17,34 @@ main{
     background-color: silver;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "h h h"
+    "n ar as"
+    "f f f" ;
+}
 
+header{
+    grid-area: h;
 }
 
 article{
     padding: 15px;
+    grid-area: ar;
 }
 
 aside{
+    grid-area: as;
     padding: 15px;
 }
 
+.kartyak{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
 nav{
-    background-color: ;
+    grid-area: n;
 }
 
 nav ul li{
@@ -49,13 +64,9 @@ nav ul li a{
     color: maroon;
 }
 
-nav ul li a:hover{
-
-}
-
-h1{
-
-}
+nav ul li:hover{
+    color: dimgray;
+}   
 
 h2{
 
@@ -74,5 +85,13 @@ img{
 }
 
 footer{
+    grid-area: f;
+}
 
+@media (max-width: 600px) {
+ 
+    .navigacio ul {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
 }
